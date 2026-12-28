@@ -1,0 +1,31 @@
+PHISHING EMAIL CONTENT ANALYSIS
+
+Case ID: PHISH-001
+Email Subject: Urgent: Your Microsoft 365 Account Will Be Suspended
+
+1. Sender Impersonation:
+The sender uses a domain containing "micr0soft"
+instead of the legitimate Microsoft domain.
+
+2. Urgency:
+The email creates a 24-hour deadline.
+
+3. Fear Tactics:
+The message threatens permanent account restriction.
+
+4. Generic Greeting:
+The email addresses the recipient as "Dear User".
+
+5. Suspicious URL:
+The URL uses an unofficial domain.
+
+6. Credential Harvesting:
+The email attempts to convince the recipient
+to verify their identity through a suspicious link.
+
+PRELIMINARY VERDICT:
+Likely phishing email.
+
+STATUS:
+Content analysis completed.
+Technical verification pending.

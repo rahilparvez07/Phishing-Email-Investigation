@@ -1,0 +1,16 @@
+From: Microsoft Security <security-alert@micr0soft-security.example>
+To: employee@company.example
+Subject: Urgent: Your Microsoft 365 Account Will Be Suspended
+
+Return-Path: <bounce@micr0soft-security.example>
+
+Received: from unknown-host.example
+ (203.0.113.45)
+ by mail.company.example
+
+Authentication-Results: mail.company.example;
+ spf=fail;
+ dkim=none;
+ dmarc=fail;
+
+Message-ID: <security-alert-001@micr0soft-security.example>

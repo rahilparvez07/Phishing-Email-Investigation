@@ -1,0 +1,5 @@
+Type,Indicator,Description,Confidence
+Email,s ecurity-alert@micr0soft-security.example,Impersonated sender,High
+Domain,micr0soft-security.example,Suspicious impersonation domain,High
+URL,https://micr0soft-security.example/verify,Suspicious verification URL,High
+IP,203.0.113.45,Simulated documentation IP,Not applicable

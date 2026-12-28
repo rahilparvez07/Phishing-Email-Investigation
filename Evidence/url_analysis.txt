@@ -1,0 +1,26 @@
+URL INVESTIGATION REPORT
+
+Case ID: PHISH-001
+
+Suspicious URL:
+https://micr0soft-security.example/verify
+
+Protocol: HTTPS
+Domain: micr0soft-security.example
+Path: /verify
+
+OBSERVATIONS:
+
+1. Domain impersonates Microsoft.
+2. Character substitution detected (0 instead of o).
+3. Verification path may indicate credential harvesting.
+4. HTTPS does not establish domain legitimacy.
+5. Domain uses reserved .example TLD.
+
+VERDICT:
+Suspicious URL – likely phishing indicator.
+
+LIMITATION:
+URL is fictional and has not been submitted
+to any live reputation service.
+No live malicious activity is verified.
